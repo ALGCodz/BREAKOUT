@@ -20,6 +20,7 @@ public class BouncyBall : MonoBehaviour
         {
             transform.position = Vector3.zero;
             rb.linearVelocity = Vector3.zero;
+            transform.Rotate(0, 0, -0.01f);
         }
         if (rb.linearVelocity.magnitude > maxVelocity)
         {
