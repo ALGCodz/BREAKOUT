@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: d83defa2769ac0b4ab3ffa5f7b22423e
+guid: 93ded90193906bf4ba630f90d0765239
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 4301074712423779184
-    second: 1000005556_0
+      213: -3674185312958818100
+    second: StarBackgrond-1_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -139,13 +139,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: 1000005556_0
+      name: StarBackgrond-1_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 2400
-        height: 1350
+        width: 1350
+        height: 2400
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -154,8 +154,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 07b4f62b9ac70bb30800000000000000
-      internalID: 4301074712423779184
+      spriteID: cc8d12eaceba20dc0800000000000000
+      internalID: -3674185312958818100
       vertices: []
       indices: 
       edges: []
@@ -174,7 +174,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      1000005556_0: 4301074712423779184
+      StarBackgrond-1_0: -3674185312958818100
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

@@ -4,7 +4,8 @@ public class BouncyBall : MonoBehaviour
 {
 
     public float minY = -5.5f;
-    public float maxVelocity = 10f;
+    public float maxVelocity = 7f;
+    public float spinDirection = 0.5f;
     Rigidbody2D rb;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
@@ -20,12 +21,15 @@ public class BouncyBall : MonoBehaviour
         {
             transform.position = Vector3.zero;
             rb.linearVelocity = Vector3.zero;
-            transform.Rotate(0, 0, -0.01f);
+           
         }
         if (rb.linearVelocity.magnitude > maxVelocity)
         {
             rb.linearVelocity = Vector3.ClampMagnitude(rb.linearVelocity, maxVelocity);
         }
+
+        //spins the ball as it travels
+        transform.Rotate(0, 0, spinDirection);
     }
 
     private void OnCollisionEnter2D(Collision2D collision)
@@ -33,6 +37,9 @@ public class BouncyBall : MonoBehaviour
         if (collision.gameObject.CompareTag("Brick"))
         {
             Destroy(collision.gameObject);
+            rb.linearVelocity = Vector3.ClampMagnitude(rb.linearVelocity, 3f);
         }
+        //when the ball collides with any object, it reverses the direction of the spin
+        spinDirection = -spinDirection;
     }
 }

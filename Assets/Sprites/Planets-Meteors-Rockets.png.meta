@@ -1,10 +1,25 @@
 fileFormatVersion: 2
-guid: fa8f7d105635ab44ebca2aa9c41faa6a
+guid: c95f57e1d05b7884eab950ac1415d107
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -8117362321965425543
-    second: 1000005559_0
+      213: -2616167425992555046
+    second: Planets-Meteors-Rockets_0
+  - first:
+      213: 517478290997720253
+    second: Planets-Meteors-Rockets_1
+  - first:
+      213: -3379102336716007633
+    second: Planets-Meteors-Rockets_2
+  - first:
+      213: 6761452777137418117
+    second: Planets-Meteors-Rockets_3
+  - first:
+      213: -6163306770935117286
+    second: Planets-Meteors-Rockets_4
+  - first:
+      213: -457607183826886089
+    second: Planets-Meteors-Rockets_5
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -139,13 +154,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: 1000005559_0
+      name: Planets-Meteors-Rockets_0
       rect:
         serializedVersion: 2
-        x: 0
-        y: 0
-        width: 2400
-        height: 1350
+        x: 19
+        y: 633
+        width: 235
+        height: 221
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -154,8 +169,118 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 97c5c1ec9f5595f80800000000000000
-      internalID: -8117362321965425543
+      spriteID: ad504cc469181bbd0800000000000000
+      internalID: -2616167425992555046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Planets-Meteors-Rockets_1
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 631
+        width: 289
+        height: 251
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db435e193c37e2700800000000000000
+      internalID: 517478290997720253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Planets-Meteors-Rockets_2
+      rect:
+        serializedVersion: 2
+        x: 824
+        y: 618
+        width: 252
+        height: 253
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f279958f3540b11d0800000000000000
+      internalID: -3379102336716007633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Planets-Meteors-Rockets_3
+      rect:
+        serializedVersion: 2
+        x: 498
+        y: 369
+        width: 223
+        height: 227
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58faad22a7185dd50800000000000000
+      internalID: 6761452777137418117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Planets-Meteors-Rockets_4
+      rect:
+        serializedVersion: 2
+        x: 803
+        y: 297
+        width: 291
+        height: 290
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1a07ac7529877aa0800000000000000
+      internalID: -6163306770935117286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Planets-Meteors-Rockets_5
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 33
+        width: 431
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 732e459d0b046a9f0800000000000000
+      internalID: -457607183826886089
       vertices: []
       indices: 
       edges: []
@@ -174,7 +299,12 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      1000005559_0: -8117362321965425543
+      Planets-Meteors-Rockets_0: -2616167425992555046
+      Planets-Meteors-Rockets_1: 517478290997720253
+      Planets-Meteors-Rockets_2: -3379102336716007633
+      Planets-Meteors-Rockets_3: 6761452777137418117
+      Planets-Meteors-Rockets_4: -6163306770935117286
+      Planets-Meteors-Rockets_5: -457607183826886089
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

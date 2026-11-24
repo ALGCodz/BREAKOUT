@@ -1,25 +1,10 @@
 fileFormatVersion: 2
-guid: 99a70ac6d7e7b4f4296d2195cfb00a6f
+guid: 23486879dde677a4a9f1607d0722c206
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 2387338645299090749
-    second: 1000005555_0
-  - first:
-      213: 806032113399024187
-    second: 1000005555_1
-  - first:
-      213: -5685297080899431114
-    second: 1000005555_2
-  - first:
-      213: -234104145536231786
-    second: 1000005555_3
-  - first:
-      213: -2257940766322925598
-    second: 1000005555_4
-  - first:
-      213: 7113498371215049754
-    second: 1000005555_5
+      213: -4686776685577433434
+    second: StarBackground-2_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -154,133 +139,23 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Meteor
+      name: StarBackground-2_0
       rect:
         serializedVersion: 2
-        x: 19
-        y: 633
-        width: 235
-        height: 221
+        x: 0
+        y: 0
+        width: 2400
+        height: 1350
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: d355d9769d7812120800000000000000
-      internalID: 2387338645299090749
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Ringed_Planet
-      rect:
-        serializedVersion: 2
-        x: 441
-        y: 631
-        width: 289
-        height: 251
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: b3ac4b4cfe99f2b00800000000000000
-      internalID: 806032113399024187
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: EarthyPlanet
-      rect:
-        serializedVersion: 2
-        x: 824
-        y: 618
-        width: 252
-        height: 253
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 6359c6a4d64c911b0800000000000000
-      internalID: -5685297080899431114
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: MoonLikePlanet
-      rect:
-        serializedVersion: 2
-        x: 498
-        y: 369
-        width: 223
-        height: 227
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 696dddc158b40ccf0800000000000000
-      internalID: -234104145536231786
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Uranus
-      rect:
-        serializedVersion: 2
-        x: 803
-        y: 297
-        width: 291
-        height: 290
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 2efd27b06de2aa0e0800000000000000
-      internalID: -2257940766322925598
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Rocket
-      rect:
-        serializedVersion: 2
-        x: 20
-        y: 33
-        width: 431
-        height: 193
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: a14c796641938b260800000000000000
-      internalID: 7113498371215049754
+      spriteID: 6ae0392af6935feb0800000000000000
+      internalID: -4686776685577433434
       vertices: []
       indices: 
       edges: []
@@ -289,7 +164,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 23c6b570358bd3145be9071fc7e07bb2
+    spriteID: 
     internalID: 0
     vertices: []
     indices: 
@@ -299,12 +174,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      EarthyPlanet: -5685297080899431114
-      Meteor: 2387338645299090749
-      MoonLikePlanet: -234104145536231786
-      Ringed_Planet: 806032113399024187
-      Rocket: 7113498371215049754
-      Uranus: -2257940766322925598
+      StarBackground-2_0: -4686776685577433434
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
