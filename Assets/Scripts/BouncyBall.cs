@@ -7,15 +7,23 @@ public class BouncyBall : MonoBehaviour
     [Header("Game Variables")]
     public int score = 0;
     public int lives = 5;
+    public bool isPlaying = true;
+
+    public GameObject Bat;
+    public GameObject[] Planets;
 
     [Header("UI Variables")]
     public TextMeshProUGUI Score_Text;
+    public GameObject[] LivesImages;
+    public GameObject GameOverPanel;
+    public TextMeshProUGUI FinalScoreText;
 
 
     [Header ("Ball Variables")]
-    public float minY = -5.5f;
-    public float maxVelocity = 7f;
-    public float spinDirection = 0.5f;
+    private float minY = -5.5f;
+    private float maxVelocity = 9f;
+    private float spinDirection = 0.5f;
+  
     Rigidbody2D rb;
 
 
@@ -23,6 +31,7 @@ public class BouncyBall : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
+        GameOverPanel.SetActive(false);
         rb = GetComponent<Rigidbody2D>();
     }
 
@@ -57,11 +66,11 @@ public class BouncyBall : MonoBehaviour
         if (collision.gameObject.CompareTag("Brick"))
         {
             Destroy(collision.gameObject);
-            rb.linearVelocity = Vector3.ClampMagnitude(rb.linearVelocity, 3f);
             IncreaseScore();
         }
         //when the ball collides with any object, it reverses the direction of the spin
         spinDirection = -spinDirection;
+        
     }
 
     private void IncreaseScore()
@@ -71,8 +80,10 @@ public class BouncyBall : MonoBehaviour
 
     private void DecreaseLives()
     {
+        //subtracts from lives and deletes the top image in the list from lives
         lives--;
-        
+        LivesImages[lives].SetActive(false);
+
         if (lives <= 0)
         {
             EndGame();
@@ -81,12 +92,25 @@ public class BouncyBall : MonoBehaviour
 
     private void UpdateUI()
     {
+        //updates score text
         Score_Text.text = "Score: " + score;
     }
 
     private void EndGame()
     {
+        //Destroys the Ball
         Destroy(gameObject);
 
+        //Destroys the Other Game Objects in the Scene
+        Destroy(Bat);
+        
+        //Shows the End of Game Screen
+        Time.timeScale = 0;
+        GameOverPanel.SetActive(true);
+
+        //Updates the final score text
+        FinalScoreText.text = "Your final score was: " + score;
     }
+
+    
 }

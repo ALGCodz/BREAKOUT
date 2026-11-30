@@ -1,12 +1,11 @@
 using UnityEngine;
-using UnityEngine.Rendering;
 
 public class SpritesSelect : MonoBehaviour
 {
     //Direction of the spin, random value between -0.3 and 0.3
     //this is unique to each instance of the object, so that they all spin in different directions
     float randomSpinDir;
-    
+
 
     public Sprite[] sprites;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
@@ -21,6 +20,9 @@ public class SpritesSelect : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
+
         transform.Rotate(0, 0, randomSpinDir);
+
+
     }
 }

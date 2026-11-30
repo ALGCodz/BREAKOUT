@@ -1,7 +1,7 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
-
+using UnityEngine.SceneManagement;
 
 public class LEVELGENERATOR : MonoBehaviour
 {
@@ -23,6 +23,15 @@ public class LEVELGENERATOR : MonoBehaviour
         }
     }
 
+    public void RestartGame()
+    {
+        Time.timeScale = 1;
+        SceneManager.LoadScene("MainScene");
+    }
 
+    public void BackToMainMenu()
+    {
+        SceneManager.LoadScene("StartScreen");
+    }
 
 }

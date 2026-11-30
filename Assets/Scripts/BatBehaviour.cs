@@ -16,8 +16,12 @@ public class BatBehaviour : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        movementHoruizontal = Input.GetAxis("Horizontal");
-        if (movementHoruizontal > 0 && transform.position.x < maxX || (movementHoruizontal <0 && transform.position.x > -maxX))
-        transform.position += Vector3.right * movementHoruizontal * speed * Time.deltaTime;
+       
+            movementHoruizontal = Input.GetAxis("Horizontal");
+            if (movementHoruizontal > 0 && transform.position.x < maxX || (movementHoruizontal < 0 && transform.position.x > -maxX))
+            {
+                transform.position += Vector3.right * movementHoruizontal * speed * Time.deltaTime;
+            }
+        
     }
 }
