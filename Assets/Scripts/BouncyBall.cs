@@ -16,6 +16,7 @@ public class BouncyBall : MonoBehaviour
     public TextMeshProUGUI Score_Text;
     public GameObject[] LivesImages;
     public GameObject GameOverPanel;
+    public GameObject GameWinPanel;
     public TextMeshProUGUI FinalScoreText;
 
 
@@ -76,6 +77,11 @@ public class BouncyBall : MonoBehaviour
     private void IncreaseScore()
     {
         score += 10;
+
+        if (score == 360)
+        {
+            GameWin();
+        }
     }
 
     private void DecreaseLives()
@@ -110,6 +116,21 @@ public class BouncyBall : MonoBehaviour
 
         //Updates the final score text
         FinalScoreText.text = "Your final score was: " + score;
+    }
+
+    private void GameWin()
+    {
+        //Destroys the Ball
+        Destroy(gameObject);
+
+        //Destroys the Other Game Objects in the Scene
+        Destroy(Bat);
+
+        //Shows the End of Game Screen
+        Time.timeScale = 0;
+        GameOverPanel.SetActive(true);
+        
+        //Dont need to set final score text, as game win will only occur if the score is equal to 360
     }
 
     
