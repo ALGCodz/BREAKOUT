@@ -1,4 +1,4 @@
-using TMPro;
+    using TMPro;
 using Unity.Hierarchy;
 using UnityEngine;
 
@@ -8,6 +8,7 @@ public class BouncyBall : MonoBehaviour
     public int score = 0;
     public int lives = 5;
     public bool isPlaying = true;
+    public int planetsCount = 48;
 
     public GameObject Bat;
     public GameObject[] Planets;
@@ -22,9 +23,12 @@ public class BouncyBall : MonoBehaviour
 
     [Header ("Ball Variables")]
     private float minY = -5.5f;
-    private float maxVelocity = 9f;
+    public float maxVelocity = 9f;
     private float spinDirection = 0.5f;
-  
+
+    public float speed = 5f;
+    public ParticleSystem hitParticles;
+   
     Rigidbody2D rb;
 
 
@@ -33,17 +37,31 @@ public class BouncyBall : MonoBehaviour
     void Start()
     {
         GameOverPanel.SetActive(false);
+        
         rb = GetComponent<Rigidbody2D>();
+        TrailRenderer trail = GetComponent<TrailRenderer>();
+        trail.Clear();
+
+        float launchAngle = UnityEngine.Random.Range(-20f, 20f); // degrees
+        Vector3 initialDirection = Quaternion.Euler(0f, 0f, launchAngle) *
+        Vector3.up;
+        rb.AddForce(initialDirection.normalized * speed, ForceMode2D.Impulse);
     }
 
     // Update is called once per frame
     void Update()
     {
         if (lives > 0) {
+
+            rb.linearVelocity = rb.linearVelocity.normalized * speed;
+
             if (transform.position.y < minY)
             {
                 transform.position = Vector3.zero;
                 rb.linearVelocity = Vector3.zero;
+                TrailRenderer trail = GetComponent<TrailRenderer>();
+                trail.Clear();
+
                 DecreaseLives();
 
             }
@@ -66,9 +84,23 @@ public class BouncyBall : MonoBehaviour
     {
         if (collision.gameObject.CompareTag("Brick"))
         {
+            //if the meteor hits a planet, breaks it
             Destroy(collision.gameObject);
+            //summons hit particles
+            ContactPoint2D contact = collision.GetContact(0);
+            ParticleSystem ps = Instantiate(hitParticles, contact.point,
+            Quaternion.identity);
+            ps.Play();
+
+            
+            //increases the score and decreases the count for the number of planets
             IncreaseScore();
+            planetsCount--;
         }
+       
+
+            
+        
         //when the ball collides with any object, it reverses the direction of the spin
         spinDirection = -spinDirection;
         
@@ -78,7 +110,7 @@ public class BouncyBall : MonoBehaviour
     {
         score += 10;
 
-        if (score == 360)
+        if (planetsCount ==0)
         {
             GameWin();
         }
