@@ -6,21 +6,16 @@ public class BatBehaviour : MonoBehaviour
     public float speed = 5;
     public float maxX = 7.5f;
 
-    float movementHoruizontal;
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
-    {
-        
-    }
-
+    float movementHorizontal;
+  
     // Update is called once per frame
     void Update()
     {
-       
-            movementHoruizontal = Input.GetAxis("Horizontal");
-            if (movementHoruizontal > 0 && transform.position.x < maxX || (movementHoruizontal < 0 && transform.position.x > -maxX))
+        //gets the horizontal input from the player and moves the bat, but only if the bat is within the bounds of the screen
+        movementHorizontal = Input.GetAxis("Horizontal");
+            if (movementHorizontal > 0 && transform.position.x < maxX || (movementHorizontal < 0 && transform.position.x > -maxX))
             {
-                transform.position += Vector3.right * movementHoruizontal * speed * Time.deltaTime;
+                transform.position += Vector3.right * movementHorizontal * speed * Time.deltaTime;
             }
         
     }
